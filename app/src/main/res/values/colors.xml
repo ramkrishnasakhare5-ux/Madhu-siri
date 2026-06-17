@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="honey_primary">#F59E0B</color>
+    <color name="honey_dark">#8B4A00</color>
+    <color name="forest_green">#4CAF70</color>
+    <color name="cream_bg">#FAF6EE</color>
+    <color name="alert_red">#DC2626</color>
+    <color name="safe_green">#16A34A</color>
+    <color name="ic_launcher_background">#F59E0B</color>
+</resources>

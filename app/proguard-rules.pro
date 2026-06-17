@@ -1,0 +1,2 @@
+-keep class com.madhusiri.model.** { *; }
+-keep class com.google.firebase.** { *; }

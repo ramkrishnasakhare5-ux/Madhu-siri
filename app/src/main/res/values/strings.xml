@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Madhu-Siri</string>
+    <string name="app_tagline">Bee-Farmer Harmony</string>
+    <string name="spray_alert_channel">Spray Alerts</string>
+    <string name="spray_alert_desc">Notifications when nearby farmers are spraying pesticides</string>
+</resources>
